@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+h1,
+h2,
+.cont {
+  color: aliceblue;
+  font-weight: 900;
+}
+
+.cont {
+  padding-inline: 30px;
+}
+
+.carousel-item {
+  padding-top: 100px !important;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("تصميم بدون عنوان.png");
+  height: 100vh;
+  overflow: auto;
+}
+
+.cont p {
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.cont .caption {
+  font-size: 1.2rem !important;
+}
+
+.cont .caption span {
+  color: rgb(49, 247, 59);
+}
+
+.div {
+  height: 250px;
+  width: 250px;
+  position: relative;
+  transform: translateY(-200px);
+  opacity: 0;
+  animation: fallDown 1.5s forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+@keyframes fallDown {
+  0% {
+    transform: translateY(-200px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.one {
+  background: linear-gradient(135deg, #cec351 0%, #dfd04e 100%);
+  animation-delay: 0s;
+}
+
+.two {
+  background: linear-gradient(135deg, #7bff9e 0%, #22c55e 100%);
+  animation-delay: 2s;
+}
+
+.three {
+  background: linear-gradient(135deg, #6edcff 0%, #2563eb 100%);
+  animation-delay: 4s;
+}
+
+.four {
+  background: linear-gradient(135deg, #cacccf 0%, #686c74 100%);
+  animation-delay: 6s;
+}
+
+.circle{
+  padding-left: 95px;
+}
+
+.div span {
+  color: aliceblue;
+  font-size: 24px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  padding-top: 300px;
+}
+
+.div img {
+  position: absolute;
+  width: 25%;
+  top: 0%;
+}
+
+.one img {
+  width: 40%;
+  top: -2%;
+  left: 0%;
+  rotate: -20deg;
+}
+.two img {
+  left: 0%;
+  rotate: -20deg;
+}
+.three img {
+  right: 0%;
+  rotate: 20deg;
+}
+.four img {
+  right: 0%;
+  rotate: 20deg;
+}
+
+.card,
+.myrow {
+  color: white;
+}
+
+.contcard{
+  height: 250px;
+}
+
+.num{
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.last p {
+  padding-top: 40px;
+  color: aliceblue;
+  padding-inline: 20px;
+  font-size: 26px;
+  font-weight: 600;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: left;
+}
+/* X-Small devices (portrait phones, less than 576px) */
+/* No media query for `xs` since this is the default in Bootstrap */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .last p {
+  padding-top: 40px;
+  color: aliceblue;
+  padding-inline: 130px;
+  font-size: 26px;
+  font-weight: 600;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: center;
+}
+  .carousel-item {
+    padding-top: 200px !important;
+  }
+
+  .div {
+    height: 320px;
+    width: 320px;
+  }
+
+  .div span {
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  .cont p {
+    font-size: 4.5rem;
+    font-weight: 900;
+  }
+
+  .cont .caption {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}
