@@ -83,10 +83,6 @@ h2,
   animation-delay: 6s;
 }
 
-.circle{
-  padding-left: 95px;
-}
-
 .div span {
   color: aliceblue;
   font-size: 24px;
@@ -200,4 +196,5 @@ h2,
 /* XX-Large devices (larger desktops, 1400px and up) */
 @media (min-width: 1400px) {
 }
+
 
